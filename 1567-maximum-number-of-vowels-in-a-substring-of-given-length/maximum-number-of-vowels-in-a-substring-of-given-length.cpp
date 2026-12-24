@@ -10,11 +10,10 @@ public:
             if(isVowel(s[i])) count++;
         }
         int lcount = count;
-        while(true){
+        while(end<n-1){
             if(isVowel(s[start])) lcount--;
             start++;
             end++;
-            if(end>n) break;
             if(isVowel(s[end])) lcount++;
             count = max(count, lcount);
         }
